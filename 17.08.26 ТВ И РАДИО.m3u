@@ -1,0 +1,201 @@
+#EXTM3U url-tvg="" m3uautoload=1
+
+#EXTINF:-1  group-title="ТВ"  tvg-id="pervy-pl4" ,Первый канал +4
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="rossia1-pl4" ,Россия 1 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="ntv-pl4" ,НТВ (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="5kanal-ru-pl4" ,Пятый канал +4
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_5TV_KRASN_KRAI/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="kultura-pl4" ,Россия К +4
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_KRASN_KRAI/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="rossia-24" ,Россия 24
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_KRASN_KRAI/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="rentv-pl4" ,Рен ТВ (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_KRASN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="sts" ,СТС
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="domashny-pl4" ,Домашний (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_KRASN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tv3-ru-pl4" ,ТВ3 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://teleoboz.ru/upload/iblock/7bf/01kvhhgdsdy8q8fkea8bkb0wiwfpepbz.JPG" ,Пятница! (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="match-tv"  tvg-logo="https://iptvx.one/picons/match-tv.png" ,Матч! HD
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R04_MATCH_KRASN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="match-tv"  tvg-logo="https://iptvx.one/picons/match-tv.png" ,Матч!
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="zvezda-pl4" ,Звезда (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_KRASN_KRAI/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="mir-pl4" ,Мир (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R03_MIR_KRSN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="360-news" ,360.ru
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_PERVIYSOVETSKIY/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="karusel" ,Карусель
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_KARUSEL/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tnt-pl4" ,ТНТ (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_KRASN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tnt4-pl2" ,ТНТ4 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="7kanal-krasnoyarsk" ,7 канал (Красноярск)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_RENTV/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="enisey-region" ,Енисей регион
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_ENISEY/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="prima"  tvg-logo="https://avatars.mds.yandex.net/get-tv-channel-logos/54380/2a0000016ff6b60e9c01635a46c1ebe1e2fa/z" ,Прима
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tvk-krasnoyarsk"  tvg-logo="https://online-red.com/images/tv/tvk.png" ,ТВК6 Красноярск
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_TVK24/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="8kanal-krasnoyarsk" ,8 канал (Красноярский край)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_8CHANNEL/variant.m3u8
+#EXTINF:-1  group-title="ТВ" ,ОТР (+4)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTR_KRSN/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="izvestia" ,ИЗВЕСТИЯ
+https://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ramnet.ru/tv/logo/000000313.png" group-title="ТВ" ,Леомакс 24! HD
+https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://ramnet.ru/tv/logo/000000313.png" group-title="ТВ" ,Леомакс 24!
+http://91.247.68.229:8000/play/leomax/index.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="luxury-hd" ,Luxury HD
+http://s1.tv-nano.com/Luxury_rec/video.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny82LzIwMjUgMTo0OToyMyBQTSZoYXNoX3ZhbHVlPTVDZkpPbWo5L3dvM2tqNnQ5dDQvK3c9PSZ2YWxpZG1pbnV0ZXM9NDgw
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://omsk.wwwttk.ru/files/block/small15455.webp" ,ВИТРИНА ТВ
+https://v4.proofix.ru/vitrina-live/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="yuvelirochka" ,ЮВЕЛИРОЧКА
+http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="perec-int"  tvg-logo="https://iptvx.one/picons/perec.png" ,Перец
+http://tinyurl.com/TvZaTak65?id=perec
+#EXTINF:-1  group-title="ТВ"  tvg-id="che"  tvg-logo="https://iptvx.one/picons/che.png" ,Че!
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="yu"  tvg-logo="https://iptvx.one/picons/yu.png" ,Ю HD
+https://cdn-01.bonus-tv.ru/u/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="retro-music-cz"  tvg-logo="https://iptvx.one/picons/retro-music-cz.png" ,Retro Music
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://www.lyngsat.com/logo/tv/ss/subbota-ru.png" ,Суббота! (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="shanson-tv"  tvg-logo="https://iptvx.one/picons/shanson-tv.png" ,Шансон-TB
+http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
+#EXTINF:-1  group-title="ТВ" ,МУЗ ТВ (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="ru-tv"  tvg-logo="https://avatars.mds.yandex.net/get-tv-shows/70241/2a00000188492c3ec9c4ec51144e2a7e2b01/335x223" ,RU.TV
+https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8?token=test
+#EXTINF:-1  group-title="ТВ"  tvg-id="europa-plus-tv"  tvg-logo="http://tv.kubtel.ru/tv_icon/europaplus.png" ,Europa Plus TV
+https://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="radio-strana-fm-tv" ,Телеканал Радио Страна ФМ
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
+#EXTINF:-1  group-title="ТВ" ,Жара ТВ
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8?token=test
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://avatars.mds.yandex.net/i?id=e44e255ef81a37e165d95030fa2ab377_sr-4422933-images-thumbs&n=13" ,TV12 Gudauta
+http://185.221.213.254:8080/Mafia2/index.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tvcentr-pl4"  tvg-logo="https://gl.weburg.net/00/tv/channels/1/18/bigposter/591122.png" ,ТВ Центр +4
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="http://static.beeline.tv/Service.svc/GetImage/p/478/entry_id/7cfd033f1a714295bc5b44f2916439e7_51/version/1/width/120/height/60" ,Солнце (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="2na2-pl4"  tvg-logo="https://avatars.mds.yandex.net/i?id=50156b88d01e34e40c5269783f0f33d1_sr-5858901-images-thumbs&n=13" ,2x2 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://iptvx.one/picons/muzsoyuz.png" ,МузСоюз HD
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tnt-music"  tvg-logo="https://iptvx.one/picons/tnt-music.png" ,FON music
+https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://apelsin.net/assets/cache_image/sweettv-logo2_990x0_010.jpg" ,SweetTVᴴᴰ
+http://s.only4.tv/9425/video.m3u8?token=fWKpoaHaSj
+#EXTINF:-1  group-title="ТВ"  tvg-id="muzhskoy"  tvg-logo="https://iptvx.one/picons/muzhskoy.png" ,Мужской
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="Авто плюс" ,Авто плюс
+http://178.218.204.217/1036/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="avto24"  tvg-logo="https://avatars.mds.yandex.net/i?id=563818ff2b94b6200eb7dafc07081eed_sr-5143110-images-thumbs&n=13" ,Авто 24
+https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="tvoyo-tv-hd" ,Твоё ТВ HD
+http://tvoetv.space:8080/tvoetv/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="kino-bez-granic" ,Кино Без Границ
+http://185.57.68.33:8091/237/playlist.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="kino-tv" ,КиноТВ
+http://185.46.16.239:8000/Kino_TV
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWDoalmr8ZOaaORynpn7OB_XkqDd1aqpHehA&s" ,Смотрим Кино и сериалы
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="kinopokaz" ,Кинопоказ
+http://178.218.204.217/1057/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="kinosezon" ,КиноСезон
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xNS8yMDI2IDExOjQ5OjIxIFBNJmhhc2hfdmFsdWU9NzBLbWM5SUpMWitZVEplblVPVDFHUT09JnZhbGlkbWludXRlcz00ODA=
+#EXTINF:-1  group-title="ТВ"  tvg-id="oxota-i-rybalka"  tvg-logo="https://iptvx.one/picons/oxota-i-rybalka.png" ,Охота и рыбалка
+https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="oxotnik-i-rybolov"  tvg-logo="https://iptvx.one/picons/oxotnik-i-rybolov.png" ,Охотник и рыболов
+https://s06.watcher.uz/123/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:-1  group-title="ТВ"  tvg-id="rutube-tv" ,RUTUBE TV
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=_9P0eJmpMpuYHGlLMgaFwg&e=2069068444&scheme=https
+#EXTINF:-1  group-title="ТВ"  tvg-id="discovery-channel"  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b3/Discovery_Channel2019_(symbol).png/revision/latest/scale-to-width-down/179?cb=20200113193255&path-prefix=es" ,Discovery Channel
+http://5.188.159.128:8070/DiscoveryChannel/index.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="texno-24" ,Т24
+http://158.101.222.193:88/georgia_play.php?id=24techno
+#EXTINF:-1  group-title="ТВ"  tvg-id="evrokino" ,Еврокино
+http://31.148.48.15/Evrokino/tracks-v1a1/mono.m3u8?token=default
+#EXTINF:-1  group-title="ТВ"  tvg-id="sovkino"  tvg-logo="https://programma-peredach.com/img/ch/200/sovetskaya-kinoklassika.webp" ,Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/2/2b/%D0%9E2%D0%A2%D0%92_3_%28%D0%BC%D0%BE%D0%BD%D0%BE%29.png/revision/latest/scale-to-width-down/250?cb=20140914074101&path-prefix=ru" ,О!2ᴴᴰ
+http://77.232.131.211/O2TV/index.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="mult"  tvg-logo="https://pic.rutubelist.ru/user/2025-09-28/79/d1/79d120a7398cf4822a3db846ba45d39b.jpg" ,Мульт
+https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="ТВ"  tvg-id="multimania"  tvg-logo="https://avatars.mds.yandex.net/i?id=ec231c097f2370db176be74188341dc7_sr-5661188-images-thumbs&n=13" ,Мультиландия
+https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Russian Mix
+https://hls-01-radiorecord.hostingradio.ru/record-rus/playlist.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,На шашлыки!
+https://hls-01-radiorecord.hostingradio.ru/record-nashashlyki/playlist.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Russian Dance
+https://srv01.gpmradio.ru/stream/trust/mp3/128/17?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJrZXkiOiJhOTAxNTY1YjBjZTZiYmNiOTY3MDIyOWNmYTBiZTY1NCIsIklQIjoiMTc2LjU5LjE0Mi4xMDYiLCJVQSI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDQuMC4wLjAgWWFCcm93c2VyLzI2LjMuMC4wIFNhZmFyaS81MzcuMzYiLCJSZWYiOiJodHRwczovLzEwMS5ydS8iLCJ1aWRfY2hhbm5lbCI6IjE3IiwidHlwZV9jaGFubmVsIjoiY2hhbm5lbCIsInR5cGVEZXZpY2UiOiJQQyIsIkJyb3dzZXIiOiJDaHJvbWUiLCJCcm93c2VyVmVyc2lvbiI6IjE0NC4wLjAuMCIsIlN5c3RlbSI6IldpbmRvd3MgMTAiLCJleHAiOjE3NzQwMzY1MzZ9.9R-Rlssyfep3TnQlZq9l4XuUKcocarYQs4PPFtbzJ40
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Нафталин FM
+https://hls-01-radiorecord.hostingradio.ru/record-naft/playlist.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Радио Красноярск Главный
+https://streamer01.1028.fm:8443/arstream
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Радио 99.1 FM Красноярск
+https://online2.99-1.ru/99i1_mp3
+#EXTINF:-1  group-title="Радио"  tvg-id="radio-dacha"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Радио Дача
+https://microit2.n340.ru:8443/VgMv0WV17ZVx1uuo_14_dacha_64?radiostatistica=101.ru
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Хиты всех времен
+https://hls-01-radiorecord.hostingradio.ru/record-alltimers/playlist.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Европа плюс 106.2 FM
+http://ep128.hostingradio.ru:8030/ep128
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Русское Радио 105.7 FM
+http://rusradio.hostingradio.ru/rusradio96.aacp?0.4177960461051895
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Capital FM 105.3 FM
+http://icecast.vgtrk.cdnvideo.ru/capitalfmmp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,7 на семи холмах 104.7 FM
+http://radio7server.streamr.ru:8040/radio7128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Маяк 103.4 FM
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_64kbps
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Шансон 103.0 FM
+http://chanson.hostingradio.ru:8041/chanson128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Наше радио 101.7 FM
+http://nashe3.hostingradio.ru/nashe-128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Вера 100.9 FM
+http://radiovera.hostingradio.ru:8007/radiovera_128
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Best FM 100.5 FM
+http://nashe3.hostingradio.ru/best-128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Новое Радио 98.4 FM
+http://icecast.newradio.cdnvideo.ru/newradio3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Шоколад 98.0 FM
+http://choco.hostingradio.ru:10010/fm
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Вести FM 97.6 FM
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Комсомольская Правда 97.2 FM
+http://kpradio.hostingradio.ru:8000/128
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Дорожное радио 96.0 FM
+http://dorognoe.hostingradio.ru:8000/dorognoe_acc
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Rock FM 95.2 FM
+http://nashe1.hostingradio.ru/rock-128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Relax FM 90.8 FM
+http://ic7.101.ru:8000/v13_1
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Страна FM 89.9 FM
+http://icecast.stranafm.cdnvideo.ru/stranafm
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Jazz FM 89.1 FM
+http://nashe3.hostingradio.ru/jazz-128.mp3
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Ретро FM 88.3 FM
+http://retroserver.streamr.ru:8043/retro128
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Радио России 66.44 УКВ
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_64kbps
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Business FM 87.5 FM
+http://bfm.hostingradio.ru:8004/fm
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Русская Зима
+https://hls-01-radiorecord.hostingradio.ru/record-ruszima/playlist.m3u8
+#EXTINF:-1  group-title="Радио"  tvg-logo="https://radiopotok.ru/f/station/256/2642.png" ,Record 80-х
+#EXT-X-ENDLIST
+https://hls-01-radiorecord.hostingradio.ru/record-1980/playlist.m3u8
